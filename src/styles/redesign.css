@@ -78,3 +78,4 @@ main>section:first-of-type::before{font-size:.62rem}
 }
 
 @media(max-width:768px){.truncate{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}[class*='line-clamp']{-webkit-line-clamp:unset!important;display:block!important;overflow:visible!important}}
+main img[alt='SQL']{display:none}
