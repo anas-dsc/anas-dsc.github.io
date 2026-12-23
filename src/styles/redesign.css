@@ -45,3 +45,34 @@ footer{border-top:1px solid var(--line)!important;background:linear-gradient(180
 main>section:first-of-type::before{position:absolute;top:1.1rem;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;z-index:2}
 @media(max-width:640px){main>section:first-of-type::before{white-space:normal;width:max-content;max-width:92vw}}
 @media(max-width:640px){.btn{width:auto}}
+
+/* Responsive audit fixes: no horizontal overflow on phones. */
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip}body{min-width:0}
+img,video,canvas,iframe{max-width:100%;height:auto}svg{max-width:100%}
+main,main section,main article,.card,.glass{min-width:0;max-width:100%}
+h1,h2,h3,h4,p,li,td,th{overflow-wrap:break-word}a{overflow-wrap:anywhere}
+pre{max-width:100%;overflow-x:auto}table{display:block;max-width:100%;overflow-x:auto}
+[class*='grid']>*{min-width:0}
+@media(max-width:768px){
+main>section,main>article{width:100%;padding-left:1rem!important;padding-right:1rem!important}
+main [class*='grid']{grid-template-columns:minmax(0,1fr)!important}
+.card [class*='flex'],.glass [class*='flex']{flex-wrap:wrap;min-width:0}
+h1{font-size:clamp(2rem,10vw,2.9rem)!important;line-height:1.08!important}
+h2{font-size:1.55rem!important;line-height:1.25}h3{font-size:1.15rem!important;line-height:1.35}
+.card,.glass{padding:1.1rem!important}
+.tag{white-space:normal;max-width:100%;overflow-wrap:anywhere}
+.btn{max-width:100%;white-space:normal;text-align:center}
+main nav,header nav,[role='tablist']{max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+main nav::-webkit-scrollbar,header nav::-webkit-scrollbar{display:none}
+main nav a,header nav a{flex:0 0 auto}
+button[aria-label='Open menu'],button[aria-label='Close menu']{width:52px!important;height:52px!important;right:14px!important;bottom:14px!important}
+footer{flex-wrap:wrap;padding-left:1rem!important;padding-right:1rem!important;padding-bottom:5.5rem!important}
+input,textarea,select{max-width:100%;font-size:16px}
+main>section:first-of-type::before{font-size:.68rem;padding:.45rem .7rem}
+}
+@media(max-width:400px){
+main>section,main>article{padding-left:.85rem!important;padding-right:.85rem!important}
+h1{font-size:1.9rem!important}.card,.glass{padding:.95rem!important}
+main>section:first-of-type::before{font-size:.62rem}
+}
