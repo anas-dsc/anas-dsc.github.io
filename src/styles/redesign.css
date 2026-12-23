@@ -44,3 +44,4 @@ footer{border-top:1px solid var(--line)!important;background:linear-gradient(180
 
 main>section:first-of-type::before{position:absolute;top:1.1rem;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;z-index:2}
 @media(max-width:640px){main>section:first-of-type::before{white-space:normal;width:max-content;max-width:92vw}}
+@media(max-width:640px){.btn{width:auto}}
