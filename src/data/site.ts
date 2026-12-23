@@ -2,6 +2,7 @@ import profile from './profile.json';
 
 export const site = {
   name: profile.name,
+  title: profile.title,
   tagline: profile.tagline,
   location: profile.location,
   email: profile.email,
