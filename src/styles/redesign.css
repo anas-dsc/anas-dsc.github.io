@@ -76,3 +76,5 @@ main>section,main>article{padding-left:.85rem!important;padding-right:.85rem!imp
 h1{font-size:1.9rem!important}.card,.glass{padding:.95rem!important}
 main>section:first-of-type::before{font-size:.62rem}
 }
+
+@media(max-width:768px){.truncate{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}[class*='line-clamp']{-webkit-line-clamp:unset!important;display:block!important;overflow:visible!important}}
